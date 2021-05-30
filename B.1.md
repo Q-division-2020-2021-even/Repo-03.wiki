@@ -9,4 +9,4 @@
 |7.Wheather  you would prefer to have an alert message when the battery will low  |yes |O|
 |8.How should the machine be?|easy to use |O|
 |9.How many balls should it shoot simultaneously?| single ball |F|
-|10.What type of ball should be used?| soft ball should be used as kids use it. |O|
+|10.What type of ball should be used?| soft ball should be used as kids use it. |o|
