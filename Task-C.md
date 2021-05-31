@@ -9,3 +9,4 @@
 |7|directly charged |Client| contradictory with point 2|
 |8|combination of red and white|Client|unique| 
 
+Design a ball shooter game machine in which it should be easy to use and carry ,only single player should use and the soft balls should be used as kids use it, with a combination of red and white colour,.
