@@ -7,5 +7,5 @@
 |5.What should be the cost of the game machine?|below 3000|C|
 |6.Will the game machine be used indoors or outdoors?|indoors |O|
 |7.Should it be charged directly through current or should it be able to work on batteries?|directly charged |O|
-|8.What should be the colour of the bot?|combination of red and white |0|
+|8.What should be the colour of the bot?|combination of red and white |O|
 |9.What other features are expected?|some LED lights |F|
