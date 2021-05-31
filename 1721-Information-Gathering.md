@@ -1,6 +1,6 @@
 |Sl.No|Link address |List the products features, what all it does(DO NOT PASTE. Write in own words)| Mechanical components |Electronic components|
 |-----|-------------|------------------------------------------------------------------------------|-----------------------|---------------------|
-|01|https://www.youtube.com/watch?v=pykwey8TKLY|This is a flappy bird game using aurdino by using push button| Push Button|  1.Arduino Uno 2. LCD Display 3. I2C Module 4. Connecting Wires 5. Breadboard|
+|01|https://www.youtube.com/watch?v=pykwey8TKLY|This is a flappy bird game using aurdino by using push button| 1. Push Button|  1.Arduino Uno 2. LCD Display 3. I2C Module 4. Connecting Wires 5. Breadboard|
 |02|https://www.youtube.com/watch?v=zdlj5S_IR2A|The snake game using aurdino and 8x8 matrix led display and joystick.|1.1 joystick|1. 1 x LED Matrix and driver 2.1 x Potentiometer 3.1 x Breadboard 4.Some jumper cables|
 
 
