@@ -1,6 +1,6 @@
 |Frame the questions and ask your partner| Write answer|In the answer an objective constraint of function? write O/F/C|
 |----------------------------------------|-------------|--------------------------------------------------------------|
-|1. Would be the cost of the game, ball shooter ?|It should be less than 4000 |C|F|B|
+|1. Would be the cost of the game, ball shooter ?|It should be less than 4000 |C|
 |2What should be the dimensions of the game, ball shooter ?| It should be 1.5(ft) x 1.5(ft) x1.5  (ft)  |C|
 |3.What should be the weight of the game ,ball shooter ?| Easy to carry |O|
 |4.What kind of power should it run? |It should run on both battery and on electricity |O|
