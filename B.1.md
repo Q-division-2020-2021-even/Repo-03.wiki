@@ -1,4 +1,5 @@
 |Frame the questions and ask your partner| Write answer|In the answer an objective constraint of function? write O/F/C|
+|----------------------------------------|-------------|c|o|f|
 |----------------------------------------|-------------|--------------------------------------------------------------|
 |1. Would be the cost of the game, ball shooter ?|It should be less than 4000 |C|
 |2What should be the dimensions of the game, ball shooter ?| It should be 1.5(ft) x 1.5(ft) x1.5  (ft)  |C|
