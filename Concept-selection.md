@@ -8,4 +8,3 @@
 ![CONCEPT 3](https://user-images.githubusercontent.com/83574460/121816014-da073c00-cc96-11eb-916b-523fe79e58c3.jpeg)
 
 ### Concept design 4
-![IMG_20210613_214913](https://user-images.githubusercontent.com/83569478/121815604-f1ddc080-cc94-11eb-9e8e-de26c59b70fc.jpg)
