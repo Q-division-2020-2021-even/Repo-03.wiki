@@ -21,5 +21,14 @@
 |refilling of balls| | |
 
 ### Activity 3: Morphological Chart
-
-											
+|Sl.No| sub functions |Mean 1|Mean 2|Mean 3|Mean 4
+|-----|--------------------------------|-----------------------------------|
+|1| store the balls |bucket| slider| vertical pipe |Bag|
+|2|shoot a ball |spring mechanism |pneumatic systems |using wheel and motor |rack and pinions|
+|3|sense the balls |infrared sensor |ultrasonic sensor |proximity sensor |photoelectric sensor|
+|4|refilling of balls |disc allowing one ball at a time |vertical pipe|        |       |
+|5|keep target moving |servo motor |DC motor |stepper motor |linear motor|
+|6|hold the target| mechanical holder| pipe |metal rod |clamp|
+|7|when it start or ends |buzzers |LED indicators |speakers |LCD screen display|
+|8|indication when the ball touches |buzzers |LED indicators |speakers |LCD screen display|
+									
