@@ -32,8 +32,7 @@
 |7|when it start or ends |buzzers |LED indicators |speakers |LCD screen display|
 |8|indication when the ball touches |buzzers |LED indicators |speakers |LCD screen display|
 
-### Activity 4:
-Which means have you used in the concept?
+### Activity 4:Which means have you used in the concept?
 |Sl.No| sub functions |concept 1|concept 2|concept 3|concept 4|Is unique? select yes or no|
 |-----|------------|---------|-------|-------|-----|------|
 |1| Store the balls |bucket| bag| vertical pipe |slider| yes|
