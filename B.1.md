@@ -1,3 +1,7 @@
+Frame questions and get answers for user 01:______PARENTS ON BEHALF OF KIDS__________
+
+Table 1 client interaction
+
 |Frame the questions and ask your partner| Write answer|In the answer an objective constraint of function? write O/F/C|
 |----------------------------------------|-------------|--------------------------------------------------------------|
 |1. Would be the cost of the game, ball shooter ?|It should be less than 4000 |C|
@@ -10,3 +14,6 @@
 |8.How should the machine be?|easy to use |O|
 |9.How many balls should it shoot simultaneously?| single ball |F|
 |10.What type of ball should be used?| soft ball should be used as kids use it. |O|
+
+
+Pick the answers for Objectives from the table 1 and add them here.
