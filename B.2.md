@@ -9,3 +9,14 @@
 |7.Should it be charged directly through current or should it be able to work on batteries?|directly charged |O|
 |8.What should be the colour of the bot?|combination of red and white |O|
 |9.What other features are expected?|some LED lights |F|
+
+###  Pick the answers for Objectives from the table 1 and add them here. 
+
+
+| Number | Objectives(Pick answers marked with O) | C1 | C2 | C3 | C4 |            
+|--------|----------------------------------------|----|----|----|----|
+| 1 | single player  | | | | |
+| 2 | indoors| | | | |
+| 3 | directly charged |  | | | |
+| 4 | combination of red and white | | | |  |
+
