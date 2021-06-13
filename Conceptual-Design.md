@@ -40,7 +40,7 @@
 |Sl.No| sub functions |concept 1|concept 2|concept 3|concept 4|Is unique? select yes or no|
 |-----|------------|---------|-------|-------|-----|------|
 |1| Store the balls |bucket| bag| vertical pipe |slider| yes|
-|2|shoot a ball |using wheel and motor |spring mechanism| spring mechanism| rack and pinions| yes|
+|2|shoot a ball |using wheel and motor |spring mechanism| spring mechanism| rack and pinions| no|
 |3|sense the balls |ultrasonic sensor  |infrared sensor |proximity sensor |photoelectric sensor| yes|
 |4|refilling of balls |disc allowing one ball at a time |disc allowing one ball at a time|    disc allowing one ball at a time    | vertical pipe   | no|
 |5|keep target moving |Rack and pinion gear |DC motor |linear motor |servo motor| yes|
