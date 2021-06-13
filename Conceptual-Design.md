@@ -31,3 +31,16 @@
 |6|hold the target| mechanical holder| pipe |metal rod |clamp|
 |7|when it start or ends |buzzers |LED indicators |speakers |LCD screen display|
 |8|indication when the ball touches |buzzers |LED indicators |speakers |LCD screen display|
+
+### Activity 4:
+Which means have you used in the concept?
+|Sl.No| sub functions |concept 1|concept 2|concept 3|concept 4|Is unique? select yes or no|
+|-----|------------|---------|-------|-------|-----|------|
+|1| Store the balls |bucket| bag| vertical pipe |slider| yes|
+|2|shoot a ball |using wheel and motor |pneumatic systems | spring mechanism| rack and pinions| yes|
+|3|sense the balls |ultrasonic sensor  |infrared sensor |proximity sensor |photoelectric sensor| yes|
+|4|refilling of balls |disc allowing one ball at a time |disc allowing one ball at a time|    disc allowing one ball at a time    | vertical pipe   | no|
+|5|keep target moving |stepper motor |DC motor |linear motor |servo motor| yes|
+|6|hold the target| pipe| clamp |metal rod |mechanical holder| yes|
+|7|when it start or ends |buzzers |LED indicators |speakers |LCD screen display| yes|
+|8|indication when the ball touches |LED indicators |buzzers |speakers |LCD screen display| yes|
