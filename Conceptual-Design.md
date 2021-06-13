@@ -20,6 +20,11 @@
 |Sense the balls| | |
 |refilling of balls| | |
 
+### ACTIVITY 02.1: Function tree	
+
+
+![flow chart](https://user-images.githubusercontent.com/83574460/121806378-36556600-cc6d-11eb-8f57-1705abac4d56.png)
+
 ### Activity 3: Morphological Chart
 |Sl.No| sub functions |Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|------------|---------|-------|-------|-----|
