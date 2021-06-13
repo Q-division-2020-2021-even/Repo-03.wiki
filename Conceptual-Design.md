@@ -28,9 +28,9 @@
 |Sl.No| sub functions |Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|------------|---------|-------|-------|-----|
 |1| store the balls |bucket| slider| vertical pipe |Bag|
-|2|shoot a ball |spring mechanism |pneumatic systems |using wheel and motor |rack and pinions|
+|2|shoot a ball |spring mechanism |using wheel and motor |rack and pinions| |
 |3|sense the balls |infrared sensor |ultrasonic sensor |proximity sensor |photoelectric sensor|
-|4|refilling of balls |disc allowing one ball at a time |vertical pipe|        |       |
+|4|refilling of balls |disc allowing one ball at a time |vertical pipe| manual       |       |
 |5|keep target moving |servo motor |DC motor |Rack and pinion gear |linear motor|
 |6|hold the target| mechanical holder| pipe |metal rod |clamp|
 |7|when it start or ends |buzzers |LED indicators |speakers |LCD screen display|
@@ -40,7 +40,7 @@
 |Sl.No| sub functions |concept 1|concept 2|concept 3|concept 4|Is unique? select yes or no|
 |-----|------------|---------|-------|-------|-----|------|
 |1| Store the balls |bucket| bag| vertical pipe |slider| yes|
-|2|shoot a ball |using wheel and motor |pneumatic systems | spring mechanism| rack and pinions| yes|
+|2|shoot a ball |using wheel and motor |spring mechanism| spring mechanism| rack and pinions| yes|
 |3|sense the balls |ultrasonic sensor  |infrared sensor |proximity sensor |photoelectric sensor| yes|
 |4|refilling of balls |disc allowing one ball at a time |disc allowing one ball at a time|    disc allowing one ball at a time    | vertical pipe   | no|
 |5|keep target moving |Rack and pinion gear |DC motor |linear motor |servo motor| yes|
