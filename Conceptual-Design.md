@@ -21,7 +21,7 @@
 |refilling of balls| | |
 
 ### Activity 3: Morphological Chart
-|Sl.No| sub functions |Mean 1|Mean 2|Mean 3|Mean 4
+|Sl.No| sub functions |Mean 1|Mean 2|Mean 3|Mean 4|
 |-----|--------------------------------|-----------------------------------|-------------|-----|
 |1| store the balls |bucket| slider| vertical pipe |Bag|
 |2|shoot a ball |spring mechanism |pneumatic systems |using wheel and motor |rack and pinions|
