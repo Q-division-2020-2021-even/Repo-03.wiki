@@ -3,7 +3,7 @@
 |-----|-------------------|---------|--------------------------------------|
 |1| yes it should be movable|Parents on behalf of the kids|unique|
 |2|   use LED lights|Parents on behalf of the kids|common|
-|3|shoot single ball|Parents on behalf of the kids|unique| 
+|3|shoot single ball |Parents on behalf of the kids|unique| 
 |4|manual working|client|unique|
 |5|control using android phone |Client|unique|
 |6|count the balls shooted|Client| unique
