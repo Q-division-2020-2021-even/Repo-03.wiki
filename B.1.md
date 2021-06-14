@@ -10,7 +10,7 @@ Table 1 client interaction
 |4.What kind of power should it run? |It should run on both battery and on electricity |O|
 |5.Should the machine be movable ?|yes it should be movable|F|
 |6.What other features do you desire in the game, ball shooter ?|use LED lights when the ball touches the target |F|
-|7.Wheather  you would prefer to have an alert message when the battery will low  |yes |O|
+|7.Wheather  you would prefer to have an alert message when the battery will low  |yes |F|
 |8.How should the machine be?|easy to use |O|
 |9.How many balls should it shoot simultaneously?| single ball |F|
 |10.What type of ball should be used?| soft ball should be used as kids use it. |O|
@@ -23,8 +23,7 @@ Table 1 client interaction
 |--------|----------------------------------------|----|----|----|----|
 | 1 |Easy to carry | | | | |
 | 2 | It should run on both battery and on electricity | | | | |
-| 3 | yes |  | | | |
-| 4 | easy to use | | | |  |
+| 3 | easy to use | | | |  |
 
 
 
@@ -65,7 +64,7 @@ B3- Constraints are relevant to the selected user groups.
 | 1 |    yes it should be movable | |  | | | |
 | 2 |   use LED lights | | | | | |
 |3 |  able to shoot a single ball at a time | | | | | |
-
+|4|    yes| | | | | |
 
 ##### Review Criteria for guides
 C1: The function is written such that it couples an action verb to a noun or object.
