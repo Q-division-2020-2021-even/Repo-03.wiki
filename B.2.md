@@ -7,7 +7,7 @@
 |5.What should be the cost of the game machine?|below 3000|C|
 |6.Will the game machine be used indoors or outdoors?|indoors |O|
 |7.Should it be charged directly through current or should it be able to work on batteries?|directly charged |O|
-|8.What should be the colour of the bot?|combination of red and white |O|
+|8.What should be the colour of the bot?|colourful |O|
 |9.What other features are expected?|some LED lights |F|
 
 ###  Pick the answers for Objectives from the table 1 and add them here. 
@@ -18,7 +18,7 @@
 | 1 | single player  | | | | |
 | 2 | indoors| | | | |
 | 3 | directly charged |  | | | |
-| 4 | combination of red and white | | | |  |
+| 4 | colourful  | | | |  |
 
 ##### Review Criteria for guides
 
