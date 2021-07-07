@@ -1,17 +1,17 @@
 ### 1.BILL OF MATERIALS(target)
 |part name	|material made up of|	description|	quantity required|	
 |---------------|-------------------|---------------|---------------------|
-|Led bulbs        |----	|-----	| 2|
+|Led bulbs        |----	|5mm LED Light Diodes	| 3|
 |pipe	|metal	|Size/Dimension	30-40 mm , Thickness	3 to 4 mmdc motor, Single Piece Length	18 metre        |1|
 |cardboard	|----	|radius of 7	| 1|
 |gear (rack and pinion)	|plastic      |---    | 1| 
-|DC motor    |----	|----   |  1|
+|DC motor    |----	|3.5 rpm ,12v   |  1|
 |micro controller| arduino mega| -----|1|
 |ultra sonic sensor|     -----| measures the distance| 1|    
 |LCD display|  ----|LCD 16x2|  1|
 |jumper wire| ------------|male to female|6|
 |resistors | ----|------|5|
-|bread board|---|----| 1|       
+|bread board|---| nickel plated 400 points| 1|       
 | CD | ----|-----|1|                   
 
 
