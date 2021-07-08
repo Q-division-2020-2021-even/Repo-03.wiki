@@ -2,7 +2,7 @@
 |part name	|material made up of|	description|	quantity required|	
 |---------------|-------------------|---------------|---------------------|
 |Led bulbs        |----	|5mm LED Light Diodes	| 3|
-|pipe	|metal	|Size/Dimension	30-40 mm , Thickness	3 to 4 mmdc motor, Single Piece Length	18 metre        |1|
+|pipe	|metal	|Size/Dimension	30-40 mm , Thickness	3 to 4 mmdc motor, Single Piece Length	10 cm        |1|
 |cardboard	|----	|radius of 7	| 1|
 |gear (rack and pinion)	|plastic      |---    | 1| 
 |DC motor    |----	|3.5 rpm ,12v   |  1|
