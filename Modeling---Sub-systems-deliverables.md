@@ -3,9 +3,9 @@
 |---------------|-------------------|---------------|---------------------|
 |Led bulbs        |----	|5mm LED Light Diodes	| 3|
 |pipe	|metal	|Size/Dimension	30-40 mm , Thickness	3 to 4 mmdc motor, Single Piece Length	10 cm        |1|
-|cardboard	|----	|radius of 7	| 1|
+|cardboard	|----	|radius of 10cm	| 1|
 |gear (rack and pinion)	|plastic      |---    | 1| 
-|DC motor    |----	|3.5 rpm ,12v   |  1|
+|DC motor    |----	|30 rpm ,12v   |  1|
 |micro controller| arduino mega| -----|1|
 |ultra sonic sensor|     -----| measures the distance| 1|    
 |LCD display|  ----|LCD 16x2|  1|
@@ -15,6 +15,8 @@
 | CD | ----|-----|1|
 |Buzzers|----|-----|1|
 |pir sensor|----|----|1|
+|adapter|----|5V 650ma|1|
+
                    
 
 
