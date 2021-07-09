@@ -17,6 +17,7 @@
 |pir sensor|----|----|1|
 |adapter|----|5V 650mA|1|
 
+
                    
 
 
@@ -28,10 +29,17 @@
 |wheel and motor	|---	|-----        |1|
 |Disk	|grey iron	|radius of 7	| 1|
 |ultra sonic sensor	|----      |---    | 1| 
-|aurdino   |----	|----   |  1|
+|micro controller  |arduino	|----   |  1|
 |buzzerr| ----| -----|1|
 |balls|     plastic| measures the distance| 10|    
-|bolts|  ----|----|  |
+|bolts|  ----|----| 6 |
+|Nuts|---|---|6|
+|dc motor|----|----|2|
+|pvc pipe |----|----|2|
+|wooden piece|---|----|1|
+|wires|---|----|10|
+|battery|---|---|2|
+
    
 
 
