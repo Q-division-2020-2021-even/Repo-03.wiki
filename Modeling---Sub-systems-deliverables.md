@@ -23,7 +23,7 @@
 |wheel and motor	|---	|-----        |1|
 |Disk	|grey iron	|radius of 7	| 1|
 |ultra sonic sensor	|----      |---    | 1| 
-|ardino   |----	|----   |  1|
+|aurdino   |----	|----   |  1|
 |buzzerr| ----| -----|1|
 |balls|     plastic| measures the distance| 10|    
 |bolts|  ----|----|  |
