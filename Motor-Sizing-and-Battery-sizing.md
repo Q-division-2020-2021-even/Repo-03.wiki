@@ -1,3 +1,5 @@
+## motor and battery sizing for targets
+
 Approximate weight of one 10 cm pvc pipe = 60g Approximate weight of Shaft = 5g Approximate weight of Disc = 75g
 
 Total weight of rotating part, M = 60 + 5 + 75 = 140g ~ 0.150kg
