@@ -26,7 +26,7 @@
 |ardino   |----	|----   |  1|
 |buzzerr| ----| -----|1|
 |balls|     plastic| measures the distance| 10|    
-|bolts|  ----|----|  30|
+|bolts|  ----|----|  |
    
 
 
