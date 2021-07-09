@@ -12,7 +12,10 @@
 |jumper wire| ------------|male to female|6|
 |resistors | ----|------|5|
 |bread board|---| nickel plated 400 points| 1|       
-| CD | ----|-----|1|                   
+| CD | ----|-----|1|
+|Buzzers|----|-----|1|
+|pir sensor|----|----|1|
+                   
 
 
 ###  2 : BILL OF MATERIALS(gun)
