@@ -1,4 +1,4 @@
-### Motor and battery sizing for targets
+### 10 Motor and battery sizing for targets
 
 Approximate weight of one 10 cm pvc pipe = 60g Approximate weight of Shaft = 5g Approximate weight of Disc = 75g
 
