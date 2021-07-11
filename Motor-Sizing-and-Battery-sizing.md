@@ -24,6 +24,6 @@ Buzzer	            1	             5	                        30
 LCD DISPLAY         1                5                           1
 Total	           ---	            ----	                521
 
-Required Total Current = 521 * 1.5 = 625mA
+Required Total Current = 521 * 1.5 = 750mA
 
-Therefore, We need an adapter of 5v 650 mA
+Therefore, We need an adapter of 5v 750 mA
