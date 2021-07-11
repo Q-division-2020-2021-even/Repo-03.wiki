@@ -15,14 +15,15 @@ Required torque = T * FOS = 3.75 * 1.5 = 5.6kgcm
 Therefore , we require 30 rpm DC motor
 
 POWER CALCULATIONS
-Components	Quantity	Voltage (in Volts)	Current (in mA)
-DC motor	    1	             5                  	300
-LED Bulbs	    2	             5	                        30
-Arduino	            1	             5-12                   	60
-PIR Sensor	    1	             5	                        100
-Buzzer	            1	             5	                        30
-LCD DISPLAY         1                5                           1
-Total	           ---	            ----	                521
+|Components	|Quantity	|Voltage (in Volts)	|Current (in mA)|
+|---------------|---------------|-----------------------|---------------|
+|DC motor	    |1	         |    5                 | 	300|
+|LED Bulbs	    |2	          |   5	                |        30|
+|Arduino	    |1	         |    5-12              |     	60|
+|PIR Sensor	   | 1	            | 5	                |      100|
+|Buzzer	            |1	           |  5	                |      30|
+|LCD DISPLAY         |1            |    5                |       1|
+|Total	        |   ---|	     ----               |      521|
 
 Required Total Current = 521 * 1.5 = 750mA
 
