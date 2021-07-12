@@ -30,3 +30,50 @@ POWER CALCULATIONS
 Required Total Current = 521 * 1.5 = 750mA
 
 Therefore, We need an adapter of 5v 750 mA
+
+
+Force = n * M * g = 0.25 * 0.043 * 9.8 = 0.10535 N
+
+Radius of Circular Disc, r = 60mm = 6cm Torque, T = F * r = 0.10535 * 0.06 = 0.006321Nm = 0.064456 kgcm Factor of safety
+ 
+FOS = 1.5
+
+Required torque = T * FOS = 0.064456 * 1.5 = 0.096684 kgcm
+
+Therefore , we require more than 1000 rpm DC motor for allowing balls.
+
+### Motorsizing for the shooter
+ 
+Approximate weight of one circular disc = 19.4g
+
+Total weight of rotating part, M = 19.4g =0.0194kg
+
+Coefficient of friction, n = 0.25 Coefficient of gravity, g = 9.8m^2/s
+
+Force = n * M * g * r= 0.25 * 0.0194 * 9.8 * 4 = 0.19012 N
+
+Radius of Circular Disc, r = 40mm = 4cm Torque, T = F * r = 0.19012 * 0.04 = 0.0076048 Nm = 0.0775474 kgcm Factor of safety
+ 
+FOS = 1.5
+
+Required torque = T * FOS = 0.0775474 * 1.5 = 0.1163211 kgcm
+
+Therefore , we require more than 1000 rpm DC motor for shooting the balls.
+
+
+###POWER CALCULATIONS
+
+|Components	|Quantity	|Voltage (in Volts)	|Current (in mA)|
+|---------------|---------------|-----------------------|---------------|
+|DC motor	    |2	         |    12              | 	600|
+|Arduino	    |1	         |    5-12              |     	60|
+|PIR Sensor	   | 1	            | 5	                |      100|
+|Buzzer	            |1	           |  5	                |      30|
+|Total	        |   ---|	     ----               |    12V 600mA, 5v 190mA  |
+
+Required Total Current of voltage 12v= 600 * 1.5 = 900mA
+
+Required Total Current of voltage 5v= 190 * 1.5 = 285mA
+
+
+Therefore, We need an adapter of 12v 1A amd an adapter of 5v 0.5A
