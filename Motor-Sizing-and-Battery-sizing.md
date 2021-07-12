@@ -32,6 +32,17 @@ Required Total Current = 521 * 1.5 = 750mA
 Therefore, We need an adapter of 5v 750 mA
 
 
+###  Motor and battery sizing for the Gun
+
+### Motorsizing for the disc
+
+Approximate weight of one circular disc = 16g 
+Approximate weight of one ping pong ball=2.7g =2.7*10 =27g
+
+Total weight of rotating part, M = 27g+16g = 43g =0.043kg
+
+Coefficient of friction, n = 0.25 Coefficient of gravity, g = 9.8m^2/s
+
 Force = n * M * g = 0.25 * 0.043 * 9.8 = 0.10535 N
 
 Radius of Circular Disc, r = 60mm = 6cm Torque, T = F * r = 0.10535 * 0.06 = 0.006321Nm = 0.064456 kgcm Factor of safety
