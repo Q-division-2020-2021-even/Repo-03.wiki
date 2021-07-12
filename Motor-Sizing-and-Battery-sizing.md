@@ -72,7 +72,7 @@ Required torque = T * FOS = 0.0775474 * 1.5 = 0.1163211 kgcm
 Therefore , we require more than 1000 rpm DC motor for shooting the balls.
 
 
-###POWER CALCULATIONS
+### POWER CALCULATIONS
 
 |Components	|Quantity	|Voltage (in Volts)	|Current (in mA)|
 |---------------|---------------|-----------------------|---------------|
