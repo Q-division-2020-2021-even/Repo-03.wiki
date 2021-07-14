@@ -27,9 +27,9 @@ POWER CALCULATIONS
 |LCD DISPLAY         |1            |    5                |       1|
 |Total	        |   ---|	     ----               |      521|
 
-Required Total Current = 521 * 1.5 = 750mA
+Required Total Current = 521 * 1.5 = 650mA
 
-Therefore, We need an adapter of 5v 750 mA
+Therefore, We need an adapter of 5v 650 mA
 
 
 ###  Motor and battery sizing for the Gun
