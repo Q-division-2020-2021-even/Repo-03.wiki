@@ -10,7 +10,7 @@ Coefficient of friction, n = 0.25 Coefficient of gravity, g = 9.8m^2/s
 
 Force = n * M * g = 0.25 * 0.150 * 9.8 = 0.3675N
 
-Radius of Disc, r = 100mm = 10cm Torque, T = F * r = 0.3675 * 0.1 = 0.03675Nm = 0.375kgcm Factor of safety, FOS = 1.5
+Radius of Disc, r = 101mm = 10.1cm Torque, T = F * r = 0.3675 * 0.1 = 0.03675Nm = 0.375kgcm Factor of safety, FOS = 1.5
 
 Required torque = T * FOS = 0.375 * 1.5 = 5.6kgcm
 
