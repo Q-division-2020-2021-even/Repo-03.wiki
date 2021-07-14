@@ -21,8 +21,8 @@ POWER CALCULATIONS
 |---------------|---------------|-----------------------|---------------|
 |DC motor	    |1	         |    5                 | 	300|
 |LED Bulbs	    |2	          |   5	                |        30|
-|Arduino	    |1	         |    5-12              |     	60|
-|PIR Sensor	   | 1	            | 5	                |      100|
+|Arduino	    |1	         |    5-12              |     	100|
+|PIR Sensor	   | 1	            | 5	                |      60|
 |Buzzer	            |1	           |  5	                |      30|
 |LCD DISPLAY         |1            |    5                |       1|
 |Total	        |   ---|	     ----               |      521|
