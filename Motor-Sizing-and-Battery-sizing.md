@@ -87,4 +87,4 @@ Required Total Current of voltage 12v= 600 * 1.5 = 900mA
 Required Total Current of voltage 5v= 190 * 1.5 = 285mA
 
 
-Therefore, We need an adapter of 12v 1A amd an adapter of 5v 0.5A
+Therefore, We need an adapter of 12v 1A and an adapter of 5v 0.5A
